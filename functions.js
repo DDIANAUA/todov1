@@ -1,0 +1,31 @@
+export const newTodoItemTemplate = ({ isDone, text, date, id }) => {
+	const newLiElement = document.createElement('li');
+	newLiElement.setAttribute('data-id', id);
+	newLiElement.classList.add('list-item');
+	const newDivItemInfoElement = document.createElement('div');
+	newDivItemInfoElement.classList.add('item-info');
+	newLiElement.append(newDivItemInfoElement);
+	const newInputCheckboxElement = document.createElement('input');
+	newInputCheckboxElement.type = 'checkbox';
+	newInputCheckboxElement.classList.add('status-checkbox');
+	newInputCheckboxElement.checked = isDone;
+	newDivItemInfoElement.append(newInputCheckboxElement);
+	const newTextItemElement = document.createElement('div');
+	newTextItemElement.classList.add('item-title-field');
+	newTextItemElement.textContent = text;
+	newDivItemInfoElement.append(newTextItemElement);
+	const newDivItemActionsElement = document.createElement('div');
+	newDivItemActionsElement.classList.add('item-actions');
+	newLiElement.append(newDivItemActionsElement);
+	const newSpanDateElement = document.createElement('span');
+	newSpanDateElement.classList.add('creation-date');
+	newSpanDateElement.textContent = date;
+	newDivItemActionsElement.append(newSpanDateElement);
+	const newButtonElement = document.createElement('button');
+	newButtonElement.classList.add('button-delete');
+	newButtonElement.type = 'button';
+	newButtonElement.textContent = 'Видалити';
+	newDivItemActionsElement.append(newButtonElement);
+
+	return newLiElement;
+};

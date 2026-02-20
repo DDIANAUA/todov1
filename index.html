@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="uk">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Адаптивний To-Do</title>
+		<link rel="stylesheet" href="style.css" />
+		<script src="./app.js" defer type="module"></script>
+	</head>
+	<body class="page-body">
+		<div class="app-wrapper">
+			<div class="main-card">
+				<h1 class="main-title">Мій Список Справ</h1>
+
+				<form id="todo-form" class="add-form">
+					<input
+						type="text"
+						id="todo-input"
+						class="input-primary"
+						placeholder="Додати нове завдання..."
+						required />
+					<button type="submit" class="button-add">Додати</button>
+				</form>
+
+				<div class="search-box">
+					<input
+						type="text"
+						id="search-input"
+						class="input-search"
+						placeholder="Пошук у списку..." />
+				</div>
+
+				<ul id="todo-list" class="items-list">
+					<li class="list-item">
+						<div class="item-info">
+							<input type="checkbox" class="status-checkbox" />
+							<div class="item-title-field">Приклад завдання</div>
+						</div>
+						<div class="item-actions">
+							<span class="creation-date">19.02.2026</span>
+							<button class="button-delete">Видалити</button>
+						</div>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</body>
+</html>

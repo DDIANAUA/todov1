@@ -1,0 +1,153 @@
+.page-body {
+	margin: 0;
+	padding: 0;
+	font-family:
+		'Inter',
+		-apple-system,
+		sans-serif;
+	background-color: #f0f2f5;
+	display: flex;
+	justify-content: center;
+	min-height: 100vh;
+}
+.app-wrapper {
+	width: 100%;
+	max-width: 600px;
+	padding: 20px;
+	box-sizing: border-box;
+}
+.main-card {
+	background: #ffffff;
+	padding: 25px;
+	border-radius: 16px;
+	box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+.main-title {
+	text-align: center;
+	color: #1a1a1a;
+	margin-bottom: 25px;
+	font-size: 1.5rem;
+}
+.add-form {
+	display: flex;
+	gap: 10px;
+	margin-bottom: 20px;
+}
+.input-primary {
+	flex: 1;
+	padding: 12px 15px;
+	border: 1px solid #d1d5db;
+	border-radius: 8px;
+	font-size: 16px;
+	outline: none;
+	transition: border-color 0.2s;
+}
+.input-primary:focus {
+	border-color: #3b82f6;
+}
+.button-add {
+	padding: 12px 20px;
+	background-color: #3b82f6;
+	color: white;
+	border: none;
+	border-radius: 8px;
+	font-weight: 600;
+	cursor: pointer;
+	transition: background 0.2s;
+}
+.button-add:hover {
+	background-color: #2563eb;
+}
+.search-box {
+	margin-bottom: 20px;
+}
+.input-search {
+	width: 100%;
+	padding: 10px 15px;
+	border: 1px solid #e5e7eb;
+	border-radius: 8px;
+	box-sizing: border-box;
+	background-color: #f9fafb;
+}
+.items-list {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+.list-item {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 12px 0;
+	border-bottom: 1px solid #f3f4f6;
+	gap: 15px;
+}
+.item-info {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	flex: 1;
+}
+.item-title-field {
+	border: none;
+	background: transparent;
+	font-size: 16px;
+	width: 100%;
+	outline: none;
+	color: #374151;
+}
+.item-actions {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+.creation-date {
+	font-size: 12px;
+	color: #9ca3af;
+	white-space: nowrap;
+}
+.button-delete {
+	background-color: #fee2e2;
+	color: #ef4444;
+	border: none;
+	padding: 6px 12px;
+	border-radius: 6px;
+	cursor: pointer;
+	font-size: 13px;
+	transition: background 0.2s;
+}
+.button-delete:hover {
+	background-color: #fecaca;
+}
+.status-checkbox:checked + .item-title-field {
+	text-decoration: line-through;
+	color: #9ca3af;
+}
+.empty-state {
+	text-align: center;
+	padding: 40px 0;
+	color: #9ca3af;
+	font-style: italic;
+}
+@media (max-width: 480px) {
+	.main-card {
+		padding: 15px;
+	}
+	.add-form {
+		flex-direction: column;
+	}
+	.button-add {
+		width: 100%;
+	}
+	.list-item {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 8px;
+	}
+	.item-actions {
+		width: 100%;
+		justify-content: space-between;
+		padding-left: 32px;
+		box-sizing: border-box;
+	}
+}
